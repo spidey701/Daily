@@ -1,0 +1,6 @@
+{
+  "name": "Daily Rewards",
+  "description": "Multi-server Discord /daily rewards bot hosted on Vercel with Neon PostgreSQL cooldowns and randomized per-role points.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
